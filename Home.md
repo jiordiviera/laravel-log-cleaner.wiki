@@ -83,7 +83,7 @@ composer install
 ```
 4. Run tests:
 ```bash
-composer test
+php artisan test
 ```
 
 ### Pull Request Guidelines
