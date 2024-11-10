@@ -27,7 +27,7 @@ composer require jiordiviera/laravel-log-cleaner
 ```json
 {
     "require": {
-        "jiordiviera/laravel-log-cleaner": "^1.0.2"
+       "jiordiviera/laravel-log-cleaner": "^1.0",
     }
 }
 ```
